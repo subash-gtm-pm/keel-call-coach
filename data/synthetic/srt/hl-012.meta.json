@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "source": "srt",
+  "call_id": "hl-012",
+  "title": "Halcyon Route // Redcedar Mutual — legal and authority",
+  "started_at": "2026-11-19T18:00:00+00:00",
+  "rep_name": "Alex Okonkwo",
+  "prospect_name": "Taylor Nguyen",
+  "prospect_company": "Redcedar Mutual",
+  "outcome": "lost",
+  "amount": 45000,
+  "speakers": {
+    "Alex Okonkwo": {
+      "id": "rep",
+      "name": "Alex Okonkwo",
+      "role": "rep"
+    },
+    "Taylor Nguyen": {
+      "id": "prospect",
+      "name": "Taylor Nguyen",
+      "role": "prospect"
+    }
+  }
+}

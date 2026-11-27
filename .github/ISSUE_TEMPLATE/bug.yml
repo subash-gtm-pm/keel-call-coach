@@ -1,0 +1,26 @@
+name: Bug
+description: Something in the pipeline, the UI, or a fixture is wrong.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: Commands, call id, and whether the provider was mock or live.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data
+      description: Confirm the transcript is synthetic, or say you will not paste a real call.
+    validations:
+      required: true

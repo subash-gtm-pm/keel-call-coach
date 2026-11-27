@@ -1,0 +1,39 @@
+{
+  "synthetic": true,
+  "note": "Recorded ungrounded items the mock model appends. The grounding gate must reject every one of them. They are not in any transcript.",
+  "items": [
+    {
+      "call_id": "hl-002",
+      "kind": "objection",
+      "category": "pricing",
+      "verbatim_quote": "Halcyon Route cannot support more than ten seats.",
+      "timestamp_sec": 9000,
+      "speaker": "Robin Patel"
+    },
+    {
+      "call_id": "hl-008",
+      "kind": "objection",
+      "category": "competitor",
+      "verbatim_quote": "We already bought Millform last Tuesday.",
+      "timestamp_sec": 8000,
+      "speaker": "Drew Salas"
+    },
+    {
+      "call_id": "hl-012",
+      "kind": "objection",
+      "category": "integration",
+      "verbatim_quote": "Your API is missing webhooks.",
+      "timestamp_sec": 7000,
+      "speaker": "Taylor Nguyen"
+    },
+    {
+      "call_id": "hl-004",
+      "kind": "rebuttal",
+      "technique": "customer_proof",
+      "verbatim_quote": "Every public company in your segment switched in a weekend.",
+      "timestamp_sec": 50,
+      "speaker": "Alex Okonkwo",
+      "objection_quote": "Switching off Northbind would take a quarter we do not have."
+    }
+  ]
+}

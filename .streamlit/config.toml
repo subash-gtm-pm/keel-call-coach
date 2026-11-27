@@ -1,0 +1,18 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+address = "0.0.0.0"
+port = 8741
+
+[theme]
+base = "light"
+primaryColor = "#c24c2c"
+backgroundColor = "#f3efe6"
+secondaryBackgroundColor = "#e7e0d2"
+textColor = "#1b2420"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

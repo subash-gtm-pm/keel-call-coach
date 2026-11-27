@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "source": "srt",
+  "call_id": "hl-009",
+  "title": "Halcyon Route // Quarry Retail — Copperlane sticker",
+  "started_at": "2026-10-29T15:00:00+00:00",
+  "rep_name": "Maya Chen",
+  "prospect_name": "Casey Nguyen",
+  "prospect_company": "Quarry Retail Group",
+  "outcome": "lost",
+  "amount": 70000,
+  "speakers": {
+    "Maya Chen": {
+      "id": "rep",
+      "name": "Maya Chen",
+      "role": "rep"
+    },
+    "Casey Nguyen": {
+      "id": "prospect",
+      "name": "Casey Nguyen",
+      "role": "prospect"
+    }
+  }
+}

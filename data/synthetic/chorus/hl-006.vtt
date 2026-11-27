@@ -1,0 +1,24 @@
+WEBVTT
+
+NOTE
+SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.
+
+1
+00:00:01.000 --> 00:00:06.000
+Jordan Hale: Reese, what has to be true to run a pilot on one lane?
+
+2
+00:00:06.500 --> 00:00:16.000
+Reese Dalton: Will it integrate with Salesforce, or is that another project?
+
+3
+00:00:16.500 --> 00:00:28.000
+Jordan Hale: The Salesforce sync is a standard connector and most teams turn it on in week two. What objects would we need on day one?
+
+4
+00:00:28.500 --> 00:00:40.000
+Reese Dalton: Accounts and the load object. The Northbind warehouse opens in March, which is unrelated to software.
+
+5
+00:00:40.500 --> 00:00:50.000
+Jordan Hale: Then we scope those two objects. I will send the field map and we can review it Tuesday.

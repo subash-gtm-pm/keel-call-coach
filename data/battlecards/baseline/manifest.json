@@ -1,0 +1,4 @@
+{
+  "objection:pricing": {"version": 1, "path": "objection-pricing.md"},
+  "competitor:northbind": {"version": 1, "path": "competitor-northbind.md"}
+}

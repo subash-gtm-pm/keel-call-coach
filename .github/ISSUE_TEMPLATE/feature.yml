@@ -1,0 +1,19 @@
+name: Feature
+description: A change to ingestion, cards, coaching, or the workspace.
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The job to be done
+      description: Which sales problem this solves. Skip platform language.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: The fixture, the screen, or the metric that will show it works.
+    validations:
+      required: true

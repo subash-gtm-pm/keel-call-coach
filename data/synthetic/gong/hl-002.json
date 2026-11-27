@@ -1,0 +1,119 @@
+{
+  "callId": "hl-002",
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "metaData": {
+    "id": "hl-002",
+    "title": "Halcyon Route // Northglass Clinics — budget",
+    "started": "2026-09-10T15:00:00+00:00",
+    "duration": 72,
+    "primaryUserId": "jordan-hale",
+    "direction": "Conference",
+    "scope": "External",
+    "purpose": "Sales",
+    "deal": {
+      "id": "deal-northglass-clinics",
+      "name": "Northglass Clinics",
+      "stage": "Closed Lost",
+      "outcome": "lost",
+      "amount": 36000
+    }
+  },
+  "parties": [
+    {
+      "id": "rep",
+      "speakerId": "rep",
+      "name": "Jordan Hale",
+      "emailAddress": "jordan-hale@halcyonroute.example",
+      "affiliation": "Internal",
+      "title": "Account Executive"
+    },
+    {
+      "id": "prospect",
+      "speakerId": "prospect",
+      "name": "Robin Patel",
+      "emailAddress": "robin-patel@buyer.example",
+      "affiliation": "External",
+      "title": "Buyer"
+    }
+  ],
+  "transcript": [
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 1000,
+          "end": 8000,
+          "text": "Robin, I can walk you through Halcyon Route from the top. Does that work?"
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 8500,
+          "end": 16000,
+          "text": "We have twelve clinics and the front desk is drowning in phone volume."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 16500,
+          "end": 40000,
+          "text": "Halcyon Route started in freight yards and the same queue problem shows up in clinics. I can keep going through the story of how the product was built and why the founders cared about wait time."
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 40500,
+          "end": 50000,
+          "text": "This price is coming in well over our budget for the year."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 50500,
+          "end": 56000,
+          "text": "I hear you, it is a lot."
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 56500,
+          "end": 64000,
+          "text": "I need to get back to the floor."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 64500,
+          "end": 72000,
+          "text": "Happy to pick it up another week if you want."
+        }
+      ]
+    }
+  ]
+}

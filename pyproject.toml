@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keel"
+version = "0.1.0"
+description = "AI call coach and battlecard generator. Ground objections from sales calls and publish the rebuttals that show up on won deals."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Subash S" }]
+keywords = ["sales", "battlecards", "gong", "coaching", "llm"]
+dependencies = [
+  "pydantic>=2.6",
+  "httpx>=0.27",
+  "numpy>=1.26",
+  "scikit-learn>=1.5",
+  "pandas>=2.2",
+  "streamlit>=1.40",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=3.0"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+keel = "keel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "app"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools.package-data]
+keel = ["py.typed"]

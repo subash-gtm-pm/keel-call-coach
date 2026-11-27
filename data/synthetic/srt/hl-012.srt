@@ -1,0 +1,23 @@
+1
+00:00:01,000 --> 00:00:12,000
+Taylor Nguyen: I need to know where the recordings are stored before legal will sign.
+
+2
+00:00:12,500 --> 00:01:18,000
+Alex Okonkwo: We also have a dispatch module, a yard module, and a mobile module. I will keep going through the tour so you can see how a driver checks in, how a yard update lands, and how a supervisor reads the board.
+
+3
+00:01:18,500 --> 00:01:30,000
+Taylor Nguyen: I would have to socialize this with our COO before I can say yes.
+
+4
+00:01:30,500 --> 00:01:36,000
+Alex Okonkwo: I understand.
+
+5
+00:01:36,500 --> 00:01:44,000
+Taylor Nguyen: Then we should stop here.
+
+6
+00:01:44,500 --> 00:01:52,000
+Alex Okonkwo: I can walk the tour again whenever you want.

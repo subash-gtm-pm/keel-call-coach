@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "source": "chorus",
+  "call_id": "hl-005",
+  "title": "Halcyon Route // Marrow & Finch — security review",
+  "started_at": "2026-10-01T14:00:00+00:00",
+  "rep_name": "Maya Chen",
+  "prospect_name": "Avery Cole",
+  "prospect_company": "Marrow & Finch Credit Union",
+  "outcome": "won",
+  "amount": 61000,
+  "speakers": {
+    "Maya Chen": {
+      "id": "rep",
+      "name": "Maya Chen",
+      "role": "rep"
+    },
+    "Avery Cole": {
+      "id": "prospect",
+      "name": "Avery Cole",
+      "role": "prospect"
+    }
+  }
+}

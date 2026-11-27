@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "source": "chorus",
+  "call_id": "hl-006",
+  "title": "Halcyon Route // Sable Freight — Salesforce",
+  "started_at": "2026-10-08T15:00:00+00:00",
+  "rep_name": "Jordan Hale",
+  "prospect_name": "Reese Dalton",
+  "prospect_company": "Sable Freight",
+  "outcome": "won",
+  "amount": 42000,
+  "speakers": {
+    "Jordan Hale": {
+      "id": "rep",
+      "name": "Jordan Hale",
+      "role": "rep"
+    },
+    "Reese Dalton": {
+      "id": "prospect",
+      "name": "Reese Dalton",
+      "role": "prospect"
+    }
+  }
+}

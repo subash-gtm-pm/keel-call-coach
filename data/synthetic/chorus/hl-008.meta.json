@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "source": "chorus",
+  "call_id": "hl-008",
+  "title": "Halcyon Route // Halden Public Works — authority",
+  "started_at": "2026-10-22T15:00:00+00:00",
+  "rep_name": "Alex Okonkwo",
+  "prospect_name": "Drew Salas",
+  "prospect_company": "Halden Public Works",
+  "outcome": "stalled",
+  "amount": 22000,
+  "speakers": {
+    "Speaker 1": {
+      "id": "rep",
+      "name": "Alex Okonkwo",
+      "role": "rep"
+    },
+    "Speaker 2": {
+      "id": "prospect",
+      "name": "Drew Salas",
+      "role": "prospect"
+    }
+  }
+}

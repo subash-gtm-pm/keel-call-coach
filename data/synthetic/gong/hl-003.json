@@ -1,0 +1,102 @@
+{
+  "callId": "hl-003",
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "metaData": {
+    "id": "hl-003",
+    "title": "Halcyon Route // Kite & Co. — Northbind displacement",
+    "started": "2026-09-17T16:00:00+00:00",
+    "duration": 54,
+    "primaryUserId": "priya-shah",
+    "direction": "Conference",
+    "scope": "External",
+    "purpose": "Sales",
+    "deal": {
+      "id": "deal-kite-co",
+      "name": "Kite & Co.",
+      "stage": "Closed Won",
+      "outcome": "won",
+      "amount": 54000
+    }
+  },
+  "parties": [
+    {
+      "id": "rep",
+      "speakerId": "rep",
+      "name": "Priya Shah",
+      "emailAddress": "priya-shah@halcyonroute.example",
+      "affiliation": "Internal",
+      "title": "Account Executive"
+    },
+    {
+      "id": "prospect",
+      "speakerId": "prospect",
+      "name": "Quinn Adler",
+      "emailAddress": "quinn-adler@buyer.example",
+      "affiliation": "External",
+      "title": "Buyer"
+    }
+  ],
+  "transcript": [
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 1000,
+          "end": 6000,
+          "text": "Quinn, where does a load lose time today?"
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 6500,
+          "end": 14000,
+          "text": "Yard checks. Dispatchers retype the same trailer into two tools."
+        },
+        {
+          "start": 14500,
+          "end": 26000,
+          "text": "Northbind already covers dispatch, so I am not sure this is different."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 26500,
+          "end": 38000,
+          "text": "A grocery customer kept Northbind for finance and moved yard checks to us in three weeks. Which Northbind screen do your dispatchers actually live in?"
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 38500,
+          "end": 46000,
+          "text": "The yard board. That is the one they trust."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 46500,
+          "end": 54000,
+          "text": "I will send the screen list after this call. That is the next step."
+        }
+      ]
+    }
+  ]
+}

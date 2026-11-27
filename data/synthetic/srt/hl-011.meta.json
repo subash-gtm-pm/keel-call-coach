@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "source": "srt",
+  "call_id": "hl-011",
+  "title": "Halcyon Route // Ivy Ridge Schools — timing",
+  "started_at": "2026-11-12T15:00:00+00:00",
+  "rep_name": "Priya Shah",
+  "prospect_name": "Rowan Blake",
+  "prospect_company": "Ivy Ridge Schools",
+  "outcome": "won",
+  "amount": 28000,
+  "speakers": {
+    "Priya Shah": {
+      "id": "rep",
+      "name": "Priya Shah",
+      "role": "rep"
+    },
+    "Rowan Blake": {
+      "id": "prospect",
+      "name": "Rowan Blake",
+      "role": "prospect"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+services:
+  keel:
+    build: .
+    ports:
+      - "8741:8741"
+    environment:
+      KEEL_LLM_PROVIDER: mock
+      KEEL_EMBEDDER: tfidf
+      KEEL_NOTION_MODE: mock
+      KEEL_SLACK_MODE: mock

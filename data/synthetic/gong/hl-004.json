@@ -1,0 +1,108 @@
+{
+  "callId": "hl-004",
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "metaData": {
+    "id": "hl-004",
+    "title": "Halcyon Route // Feldspan Manufacturing — Northbind switch",
+    "started": "2026-09-24T15:30:00+00:00",
+    "duration": 146,
+    "primaryUserId": "alex-okonkwo",
+    "direction": "Conference",
+    "scope": "External",
+    "purpose": "Sales",
+    "deal": {
+      "id": "deal-feldspan-manufacturing",
+      "name": "Feldspan Manufacturing",
+      "stage": "Closed Lost",
+      "outcome": "lost",
+      "amount": 27000
+    }
+  },
+  "parties": [
+    {
+      "id": "rep",
+      "speakerId": "rep",
+      "name": "Alex Okonkwo",
+      "emailAddress": "alex-okonkwo@halcyonroute.example",
+      "affiliation": "Internal",
+      "title": "Account Executive"
+    },
+    {
+      "id": "prospect",
+      "speakerId": "prospect",
+      "name": "Morgan Ellis",
+      "emailAddress": "morgan-ellis@buyer.example",
+      "affiliation": "External",
+      "title": "Buyer"
+    }
+  ],
+  "transcript": [
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 2000,
+          "end": 12000,
+          "text": "Switching off Northbind would take a quarter we do not have."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 12500,
+          "end": 80000,
+          "text": "We also have a dispatch module, a yard module, a driver module, and a reporting module that covers the same screens. I can keep going through the feature list if that helps you compare every screen."
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 80500,
+          "end": 92000,
+          "text": "The dispatch leads will hate a new screen in the middle of peak season."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 92500,
+          "end": 130000,
+          "text": "Let me walk the interface from the login through the yard board and then the driver view and then the reports, because once you see the whole tour I think the concern goes away."
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 130500,
+          "end": 138000,
+          "text": "I have a shift change. I should go."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 138500,
+          "end": 146000,
+          "text": "I can keep the tour going next time we get a window."
+        }
+      ]
+    }
+  ]
+}

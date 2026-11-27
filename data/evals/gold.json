@@ -1,0 +1,169 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "objections": [
+    {
+      "call_id": "hl-001",
+      "category": "pricing",
+      "verbatim_quote": "About thirty a week. The license is too expensive for a team our size.",
+      "timestamp_sec": 22.5,
+      "speaker": "Sam Rivera"
+    },
+    {
+      "call_id": "hl-001",
+      "category": "competitor",
+      "verbatim_quote": "We already run Northbind and ripping it out feels risky.",
+      "timestamp_sec": 45.0,
+      "speaker": "Sam Rivera"
+    },
+    {
+      "call_id": "hl-002",
+      "category": "pricing",
+      "verbatim_quote": "This price is coming in well over our budget for the year.",
+      "timestamp_sec": 40.5,
+      "speaker": "Robin Patel"
+    },
+    {
+      "call_id": "hl-003",
+      "category": "competitor",
+      "verbatim_quote": "Northbind already covers dispatch, so I am not sure this is different.",
+      "timestamp_sec": 14.5,
+      "speaker": "Quinn Adler"
+    },
+    {
+      "call_id": "hl-004",
+      "category": "competitor",
+      "verbatim_quote": "Switching off Northbind would take a quarter we do not have.",
+      "timestamp_sec": 2.0,
+      "speaker": "Morgan Ellis"
+    },
+    {
+      "call_id": "hl-004",
+      "category": "change_management",
+      "verbatim_quote": "The dispatch leads will hate a new screen in the middle of peak season.",
+      "timestamp_sec": 80.5,
+      "speaker": "Morgan Ellis"
+    },
+    {
+      "call_id": "hl-005",
+      "category": "security",
+      "verbatim_quote": "Our security team will block this without a SOC 2 report.",
+      "timestamp_sec": 6.5,
+      "speaker": "Avery Cole"
+    },
+    {
+      "call_id": "hl-006",
+      "category": "integration",
+      "verbatim_quote": "Will it integrate with Salesforce, or is that another project?",
+      "timestamp_sec": 6.5,
+      "speaker": "Reese Dalton"
+    },
+    {
+      "call_id": "hl-007",
+      "category": "implementation",
+      "verbatim_quote": "How long does implementation take? We cannot afford a six-month project.",
+      "timestamp_sec": 6.5,
+      "speaker": "Jamie Ortiz"
+    },
+    {
+      "call_id": "hl-008",
+      "category": "authority",
+      "verbatim_quote": "I cannot approve this. Procurement and my director have to sign.",
+      "timestamp_sec": 1.0,
+      "speaker": "Drew Salas"
+    },
+    {
+      "call_id": "hl-009",
+      "category": "pricing",
+      "verbatim_quote": "Copperlane's bundle looks cheaper on the sticker price.",
+      "timestamp_sec": 7.5,
+      "speaker": "Casey Nguyen"
+    },
+    {
+      "call_id": "hl-010",
+      "category": "pricing",
+      "verbatim_quote": "Millform's price is cheaper and our CFO will ask why we would pay more.",
+      "timestamp_sec": 24.5,
+      "speaker": "Parker Brooks"
+    },
+    {
+      "call_id": "hl-011",
+      "category": "timing",
+      "verbatim_quote": "We are not starting anything until next quarter.",
+      "timestamp_sec": 6.5,
+      "speaker": "Rowan Blake"
+    },
+    {
+      "call_id": "hl-012",
+      "category": "security",
+      "verbatim_quote": "I need to know where the recordings are stored before legal will sign.",
+      "timestamp_sec": 1.0,
+      "speaker": "Taylor Nguyen"
+    },
+    {
+      "call_id": "hl-012",
+      "category": "authority",
+      "verbatim_quote": "I would have to socialize this with our COO before I can say yes.",
+      "timestamp_sec": 78.5,
+      "speaker": "Taylor Nguyen"
+    }
+  ],
+  "competitor_mentions": [
+    {
+      "call_id": "hl-001",
+      "competitor": "Northbind",
+      "verbatim_quote": "We already run Northbind and ripping it out feels risky.",
+      "timestamp_sec": 45.0,
+      "speaker": "Sam Rivera"
+    },
+    {
+      "call_id": "hl-001",
+      "competitor": "Northbind",
+      "verbatim_quote": "A freight operator we onboarded kept Northbind for payroll and moved only dispatch. I will send that one-page migration note and we can walk your ops lead through it Thursday.",
+      "timestamp_sec": 56.5,
+      "speaker": "Maya Chen"
+    },
+    {
+      "call_id": "hl-003",
+      "competitor": "Northbind",
+      "verbatim_quote": "Northbind already covers dispatch, so I am not sure this is different.",
+      "timestamp_sec": 14.5,
+      "speaker": "Quinn Adler"
+    },
+    {
+      "call_id": "hl-003",
+      "competitor": "Northbind",
+      "verbatim_quote": "A grocery customer kept Northbind for finance and moved yard checks to us in three weeks. Which Northbind screen do your dispatchers actually live in?",
+      "timestamp_sec": 26.5,
+      "speaker": "Priya Shah"
+    },
+    {
+      "call_id": "hl-004",
+      "competitor": "Northbind",
+      "verbatim_quote": "Switching off Northbind would take a quarter we do not have.",
+      "timestamp_sec": 2.0,
+      "speaker": "Morgan Ellis"
+    },
+    {
+      "call_id": "hl-009",
+      "competitor": "Copperlane",
+      "verbatim_quote": "Copperlane's bundle looks cheaper on the sticker price.",
+      "timestamp_sec": 7.5,
+      "speaker": "Casey Nguyen"
+    },
+    {
+      "call_id": "hl-010",
+      "competitor": "Northbind",
+      "verbatim_quote": "Northbind renewal is too expensive, which is why I took this call.",
+      "timestamp_sec": 6.5,
+      "speaker": "Parker Brooks"
+    },
+    {
+      "call_id": "hl-010",
+      "competitor": "Millform",
+      "verbatim_quote": "Millform's price is cheaper and our CFO will ask why we would pay more.",
+      "timestamp_sec": 24.5,
+      "speaker": "Parker Brooks"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+name: Eval regression
+description: Precision, recall, grounding, or rubric MAE moved.
+title: "[eval] "
+labels: ["eval"]
+body:
+  - type: textarea
+    id: numbers
+    attributes:
+      label: Numbers
+      description: Before and after for precision, recall, grounding, and rubric MAE.
+    validations:
+      required: true
+  - type: textarea
+    id: cause
+    attributes:
+      label: What changed
+      description: Extractor, gold label, or fixture. Do not "fix" the gate by editing gold to match a bug.
+    validations:
+      required: true

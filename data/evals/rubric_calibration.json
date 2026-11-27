@@ -1,0 +1,75 @@
+{
+  "note": "Human scores for rebuttal text. The rubric is not allowed to read this file while scoring calls. Eval compares the rubric to these labels.",
+  "cases": [
+    {
+      "id": "roi-question",
+      "text": "Teams your size usually see payback in two quarters because dispatch queue time drops by about a third. Would that overtime line be the number you would take to your VP?",
+      "latency_sec": 12,
+      "human_score": 5,
+      "note": "Proof plus a question that makes the buyer apply it."
+    },
+    {
+      "id": "acknowledge",
+      "text": "I hear you, it is a lot.",
+      "latency_sec": 10,
+      "human_score": 2,
+      "note": "Acknowledgement with no proof and no question."
+    },
+    {
+      "id": "feature-dump",
+      "text": "We also have a dispatch module, a yard module, and a reporting module. I can keep going through the feature list.",
+      "latency_sec": 8,
+      "human_score": 2,
+      "note": "Module tour. Does not answer the objection."
+    },
+    {
+      "id": "discount",
+      "text": "We can come down ten percent if that helps you match the price.",
+      "latency_sec": 12,
+      "human_score": 2,
+      "note": "Price cut with no proof."
+    },
+    {
+      "id": "security-question",
+      "text": "We can send the SOC 2 type II packet and the encryption overview today. Would your security reviewer join a twenty-minute call this week?",
+      "latency_sec": 12,
+      "human_score": 5,
+      "note": "Answers the control and asks for the reviewer."
+    },
+    {
+      "id": "no-rebuttal",
+      "text": null,
+      "latency_sec": null,
+      "human_score": 1,
+      "note": "The buyer objected and the rep never answered."
+    },
+    {
+      "id": "timeline",
+      "text": "A standard connector is usually on in week two.",
+      "latency_sec": 15,
+      "human_score": 4,
+      "note": "Specific time box, no question."
+    },
+    {
+      "id": "question-only",
+      "text": "What would need to be true for your director to sponsor this?",
+      "latency_sec": 9,
+      "human_score": 3,
+      "note": "Useful question, no proof."
+    },
+    {
+      "id": "proof-then-discount",
+      "text": "Teams see payback in two quarters, but I can also come down ten percent if that helps.",
+      "latency_sec": 11,
+      "human_score": 3,
+      "note": "Proof is undercut by an immediate discount. Human score is 3. The rubric caps any discount at 2, so this case is the known one-point miss."
+    },
+    {
+      "id": "customer-question",
+      "text": "A freight operator we onboarded kept the old tool for payroll. Which screen do your dispatchers live in?",
+      "latency_sec": 14,
+      "human_score": 5,
+      "note": "Named migration plus a question."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "source": "chorus",
+  "call_id": "hl-007",
+  "title": "Halcyon Route // Cinder Street Hotels — implementation",
+  "started_at": "2026-10-15T17:00:00+00:00",
+  "rep_name": "Priya Shah",
+  "prospect_name": "Jamie Ortiz",
+  "prospect_company": "Cinder Street Hotels",
+  "outcome": "won",
+  "amount": 39000,
+  "speakers": {
+    "Priya Shah": {
+      "id": "rep",
+      "name": "Priya Shah",
+      "role": "rep"
+    },
+    "Jamie Ortiz": {
+      "id": "prospect",
+      "name": "Jamie Ortiz",
+      "role": "prospect"
+    }
+  }
+}

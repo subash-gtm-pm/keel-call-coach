@@ -1,0 +1,141 @@
+{
+  "callId": "hl-001",
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC FIXTURE. Fictional Halcyon Route sales call. Not a recording of a real person, company, or deal. Northbind, Copperlane, and Millform are fictional competitor names in this book.",
+  "metaData": {
+    "id": "hl-001",
+    "title": "Halcyon Route // Brightpath Logistics — price and Northbind",
+    "started": "2026-09-03T15:00:00+00:00",
+    "duration": 80,
+    "primaryUserId": "maya-chen",
+    "direction": "Conference",
+    "scope": "External",
+    "purpose": "Sales",
+    "deal": {
+      "id": "deal-brightpath-logistics",
+      "name": "Brightpath Logistics",
+      "stage": "Closed Won",
+      "outcome": "won",
+      "amount": 48000
+    }
+  },
+  "parties": [
+    {
+      "id": "rep",
+      "speakerId": "rep",
+      "name": "Maya Chen",
+      "emailAddress": "maya-chen@halcyonroute.example",
+      "affiliation": "Internal",
+      "title": "Account Executive"
+    },
+    {
+      "id": "prospect",
+      "speakerId": "prospect",
+      "name": "Sam Rivera",
+      "emailAddress": "sam-rivera@buyer.example",
+      "affiliation": "External",
+      "title": "Buyer"
+    }
+  ],
+  "transcript": [
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 2000,
+          "end": 7000,
+          "text": "Thanks for the time, Sam. What broke in dispatch this quarter?"
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 7500,
+          "end": 16000,
+          "text": "Drivers wait on the yard and the overtime bill is the part my VP sees."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 16500,
+          "end": 22000,
+          "text": "How many loads sit more than an hour?"
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 22500,
+          "end": 34000,
+          "text": "About thirty a week. The license is too expensive for a team our size."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 34500,
+          "end": 44500,
+          "text": "Teams your size usually see payback in two quarters because dispatch queue time drops by about a third. Would that overtime line be the number you would take to your VP?"
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 45000,
+          "end": 56000,
+          "text": "We already run Northbind and ripping it out feels risky."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 56500,
+          "end": 66500,
+          "text": "A freight operator we onboarded kept Northbind for payroll and moved only dispatch. I will send that one-page migration note and we can walk your ops lead through it Thursday."
+        }
+      ]
+    },
+    {
+      "speakerId": "prospect",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 67000,
+          "end": 74000,
+          "text": "Thursday works if you send the note first."
+        }
+      ]
+    },
+    {
+      "speakerId": "rep",
+      "topic": null,
+      "sentences": [
+        {
+          "start": 74500,
+          "end": 80000,
+          "text": "I will send the note today. That is the next step."
+        }
+      ]
+    }
+  ]
+}
