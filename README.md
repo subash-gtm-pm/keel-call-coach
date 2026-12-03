@@ -1,7 +1,7 @@
 # Keel
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-1b2420)
-![CI](https://img.shields.io/badge/CI-ruff%20%C2%B7%20pytest%20%C2%B7%20eval%20gate-1e6b52)
+![CI](https://github.com/subash-gtm-pm/keel-call-coach/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-c24c2c)
 
 Keel is a call coach for a sales team that keeps relearning the same four objections. It reads a Gong or caption export, strips personal data, keeps only objections it can quote, and writes the rebuttals from won deals back into a battlecard.
